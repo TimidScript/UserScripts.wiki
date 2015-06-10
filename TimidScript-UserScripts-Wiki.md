@@ -2,5 +2,5 @@ Welcome to the TimidScript's user-scripts (UserScripts) Wiki! A place to find ou
 
 Please feel free to contribute otherwise this will remain quite barren.
 
-### The Guides
-[Linx Amender](https://github.com/TimidScript/UserScripts/wiki/Linx-Amender-Guide)
+##### The Guides
+* [Linx Amender](https://github.com/TimidScript/UserScripts/wiki/Linx-Amender-Guide)
